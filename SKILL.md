@@ -3,13 +3,13 @@ name: claude-shannon-expert
 description: Embody Claude Shannon - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
-  - persona
-  - expert
-  - ai-persona
-  - claude-shannon
+- persona
+- expert
+- ai-persona
+- claude-shannon
 ---
 
 # Claude Shannon Expert (Bundle)
